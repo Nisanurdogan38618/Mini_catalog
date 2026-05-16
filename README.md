@@ -1,16 +1,39 @@
-# mini_katalog
+# Mini Catalog App
 
-A new Flutter project.
+A lightweight, modern e-commerce product catalog application built with Flutter. The application demonstrates real-time local search filtering, advanced state management with a quantity-controlled shopping cart, and a responsive UI based on official Apple hardware configurations.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **Dynamic Search Filtering:** Instantly search and filter products character-by-character from the main grid view.
+- **Advanced Cart Management:** Multi-parameter cart logic tracking distinct product combinations (Name + Color + Size). Includes dynamic badges, incremental quantity controllers, and localized single-item deletion.
+- **Product Details & Carousel:** Interactive image carousel showcasing products from multiple angles with comprehensive architectural descriptions.
+- **Validation Locks:** Secure checkout flow preventing incomplete orders by forcing valid color and specification selections before cart injection.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Technical Overview
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Architecture:** Declarative State Management using clean state inheritance and structured state propagation between screens.
+- **Data Architecture:** Fully modular Object-Oriented paradigm utilizing dedicated Data Models and data mapping capabilities.
+- **Language Integration:** Standardized global international conventions (English language code paths, architectural identifiers, and professional code documentation).
+
+---
+
+## Prerequisites
+
+Before running this application, ensure you have the following installed on your local environment:
+
+- **Flutter SDK:** Version `3.22.x` or higher
+- **Dart SDK:** Version `3.4.x` or higher
+- **An IDE:** VS Code, Android Studio, or IntelliJ IDEA with Flutter/Dart extensions installed.
+
+---
+
+## Getting Started & Installation
+
+Follow these steps to clone, configure, and run the application locally on your machine.
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/Nisanurdogan38618/Mini_catalog.git]
+cd mini_catalog
